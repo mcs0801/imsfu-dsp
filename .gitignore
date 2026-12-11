@@ -1,0 +1,9 @@
+bin/
+*.jar
+results/
+data/*.txt
+imsfu_work/
+imsfu_verify/
+Exp_IMSFU_*.tsv
+Patterns_*
+MISMATCH_*

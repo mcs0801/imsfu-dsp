@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "IMSFU: Incremental Skyline Frequent-Utility Itemset Mining"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/mcs0801/imsfu-dsp"
+authors:
+  - family-names: Ashraf
+    given-names: Muhammad Waheed
+    affiliation: "FAST National University of Computer and Emerging Sciences, Islamabad"
+  - family-names: Naeem
+    given-names: M. Asif
+    affiliation: "FAST National University of Computer and Emerging Sciences, Islamabad"
+keywords:
+  - skyline itemset mining
+  - high-utility itemset mining
+  - incremental mining
+  - massive data
+preferred-citation:
+  type: article
+  title: "IMSFU: Incremental Skyline Frequent-Utility Itemset Mining on Massive Data via Delta-Segmented Partitions"
+  authors:
+    - family-names: Ashraf
+      given-names: Muhammad Waheed
+    - family-names: Naeem
+      given-names: M. Asif
+  year: 2026
