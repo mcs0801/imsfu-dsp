@@ -11,7 +11,7 @@ authors:
     given-names: Muhammad Waheed
     affiliation: "Department of AI & Data Science, National University of Computer & Emerging Sciences, Islamabad, Pakistan"
   - family-names: Naeem
-    given-names: M. Asif
+    given-names: Muhammad Asif
     affiliation: "Department of AI & Data Science, National University of Computer & Emerging Sciences, Islamabad, Pakistan"
 keywords:
   - skyline itemset mining
@@ -25,5 +25,5 @@ preferred-citation:
     - family-names: Ashraf
       given-names: Muhammad Waheed
     - family-names: Naeem
-      given-names: M. Asif
+      given-names: Muhammad Asif
   year: 2026
