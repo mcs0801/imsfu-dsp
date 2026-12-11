@@ -9,10 +9,10 @@ repository-code: "https://github.com/mcs0801/imsfu-dsp"
 authors:
   - family-names: Ashraf
     given-names: Muhammad Waheed
-    affiliation: "FAST National University of Computer and Emerging Sciences, Islamabad"
+    affiliation: "Department of AI & Data Science, National University of Computer & Emerging Sciences, Islamabad, Pakistan"
   - family-names: Naeem
     given-names: M. Asif
-    affiliation: "FAST National University of Computer and Emerging Sciences, Islamabad"
+    affiliation: "Department of AI & Data Science, National University of Computer & Emerging Sciences, Islamabad, Pakistan"
 keywords:
   - skyline itemset mining
   - high-utility itemset mining
